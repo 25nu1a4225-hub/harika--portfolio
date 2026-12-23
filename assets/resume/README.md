@@ -1,0 +1,1 @@
+Add your real resume PDF to this folder and name it `resume.pdf`. The portfolio's View and Download buttons check for this file before acting. Do not commit confidential information you do not want public.
